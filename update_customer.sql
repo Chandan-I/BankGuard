@@ -1,0 +1,2 @@
+-- SQLite
+ALTER TABLE customers ADD COLUMN password_hash VARCHAR(255);
